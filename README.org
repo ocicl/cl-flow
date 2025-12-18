@@ -1,0 +1,9 @@
+* cl-flow
+
+Data-flow driven concurrency model for Common Lisp.
+
+|---------+----------------------------------------------|
+| source  | git:https://github.com/borodust/cl-flow.git |
+| commit  | ebb0282                                      |
+| systems | cl-flow                                      |
+|---------+----------------------------------------------|
